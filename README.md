@@ -95,7 +95,7 @@ The graders disagreed most on the two models with the longest answers, gemini-4-
 
 ### Agreement with expert grading
 
-A domain expert (the author of the question bank, whose PhD research on sorbent-based desulfurization underlies many of the questions) graded 32 answers blind to model and grader: all 22 answers on which the graders disagreed after the answer key was revised, and 10 answers chosen at random (seed 2026) from those on which they agreed. Two answers were left ungraded because the expert judged the questions (Q20, Q22) too open-ended to grade those answers. Expert grades are in `results/run1/expert_grades.csv`.
+A domain expert (the author of the question bank, whose PhD research on sorbent-based desulfurization underlies many of the questions) graded 32 answers blind to model and grader: the 22 answers on which the graders disagreed when the sample was drawn, and 10 answers chosen at random (seed 2026) from those on which they agreed. The Q17 and Q19 rubrics were revised again after the sample was drawn. Under the final grades, 21 of the 24 disagreements are in the sample, and one sampled answer (Q17, claude-fable-5-1) is no longer a disagreement. Two answers were left ungraded because the expert judged the questions (Q20, Q22) too open-ended to grade those answers. Expert grades are in `results/run1/expert_grades.csv`.
 
 | Grader | Same grade as expert (of 30) | Stricter than expert | More lenient than expert |
 | - | - | - | - |
@@ -107,7 +107,7 @@ Both graders were stricter than the expert and never more lenient. claude-opus-5
 
 ## Limitations
 
-- **Expert sample.** One expert graded 30 answers, 22 of which were selected because the graders disagreed, so the sample overrepresents borderline answers. The rubrics for Q12, Q17, and Q19 were revised using these same answers, so the 77% agreement figure is likely optimistic. The expert graded 26 of the 30 answers as Full, which suggests that some questions are not difficult enough to separate current models.
+- **Expert sample.** One expert graded 30 answers, 20 of which were selected because the graders disagreed, so the sample overrepresents borderline answers. The rubrics for Q12, Q17, and Q19 were revised using these same answers, so the 77% agreement figure is likely optimistic. The expert graded 26 of the 30 answers as Full, which suggests that some questions are not difficult enough to separate current models.
 
 - **Answer keys.** The rubrics were written by a single expert from selected publications and the expert's dissertation, and follow the interpretations given there. Where the literature is not settled, other researchers may accept answers the rubrics mark down. The rubrics were also revised during this run: requirements that the questions do not ask for were removed, and wording that led graders to penalize correct answers (Q12) or to rely on results not given in the question (Q17) was corrected. Grades under the earlier key are retained for comparison. Grader strictness depends closely on rubric wording, so further revisions could change scores.
 
